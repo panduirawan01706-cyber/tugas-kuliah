@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tugas Kuliah</string>
+    <string name="title_activity_main">Tugas Kuliah</string>
+    <string name="package_name">id.ac.kampus.tugaskuliah.nim24010019</string>
+    <string name="custom_url_scheme">id.ac.kampus.tugaskuliah.nim24010019</string>
+</resources>
